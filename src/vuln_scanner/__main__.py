@@ -1,0 +1,6 @@
+"""Entry point for vuln-scanner package."""
+
+from vuln_scanner.cli import main
+
+if __name__ == "__main__":
+    main()
